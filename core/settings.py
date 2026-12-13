@@ -31,9 +31,9 @@ MEDIA_URL = "/media/"
 SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = os.environ.get("DJANGO_DEBUG", "False").lower()
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["https://fabiandev.pythonanywhere.com/"]
 
 
 # Application definition
@@ -133,7 +133,9 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-STATIC_URL = "static/"
+STATIC_URL = "/static/"
+# Target folder for collectstatic, served by PythonAnywhere's static files mapping
+STATIC_ROOT = BASE_DIR / "staticfiles"
 
 
 # Email
