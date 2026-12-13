@@ -31,9 +31,9 @@ MEDIA_URL = "/media/"
 SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = os.environ.get("DJANGO_DEBUG", "False").lower()
+DEBUG = os.environ.get("DJANGO_DEBUG", "False").lower() == "true"
 
-ALLOWED_HOSTS = ["https://fabiandev.pythonanywhere.com/"]
+ALLOWED_HOSTS = ["fabiandev.pythonanywhere.com"]
 
 
 # Application definition
