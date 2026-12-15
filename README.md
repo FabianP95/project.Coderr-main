@@ -2,6 +2,15 @@
 
 Coderr is the backend for a freelancer-developer platform, built with Django and Django REST Framework. The repository also contains the frontend in the `frontend/` directory, which consumes the REST API provided by the backend.
 
+## Live demo
+
+The `deploy` branch of this project is hosted on PythonAnywhere:
+
+- Frontend: https://fabiandev.pythonanywhere.com/frontend/index.html
+- API: https://fabiandev.pythonanywhere.com/api/
+
+The frontend in `frontend/` is configured for the hosted backend (`frontend/shared/scripts/config.js`). To run it against a local backend, change `API_BASE_URL` and `STATIC_BASE_URL` there to `http://127.0.0.1:8000/api/` and `http://127.0.0.1:8000/`.
+
 ## Project goal
 
 The platform allows:
